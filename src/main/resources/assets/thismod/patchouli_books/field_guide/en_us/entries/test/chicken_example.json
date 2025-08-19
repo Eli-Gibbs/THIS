@@ -1,0 +1,16 @@
+{
+  "name": "Chicken (Example)",
+  "icon": "minecraft:feather",
+  "category": "thismod:chicken_category",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "You'll find information on the chicken here"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:chicken",
+      "text": "The Chicken."
+    }
+  ]
+}

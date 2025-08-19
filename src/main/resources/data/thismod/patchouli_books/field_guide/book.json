@@ -1,0 +1,8 @@
+{
+  "name": "THIS Field Guide",
+  "landing_text": "THIS's guide to the wild!",
+  "version": 1,
+  "creative_tab": "thismod:this_items_tab",
+  "use_resource_pack": true,
+  "model": "thismod:field_guide"
+}

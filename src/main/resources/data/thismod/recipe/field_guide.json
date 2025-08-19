@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "pattern": [
+    "AB",
+    "CC"
+  ],
+  "key": {
+    "A": [
+      "minecraft:book"
+    ],
+    "B": [
+      "minecraft:leather"
+    ],
+    "C": [
+      "minecraft:feather"
+    ]
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:book"
+    },
+    {
+      "item": "minecraft:leather"
+    },
+    {
+      "item": "minecraft:feather"
+    },
+    {
+      "item": "minecraft:feather"
+    }
+  ],
+  "result": {
+    "id": "patchouli:guide_book",
+    "components": {
+      "patchouli:book": "thismod:field_guide"
+    }
+  }
+}
